@@ -1,0 +1,147 @@
+$date
+	Wed Dec 30 05:51:07 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_display_driver $end
+$var wire 7 ! seg4 [6:0] $end
+$var wire 7 " seg3 [6:0] $end
+$var wire 7 # seg2 [6:0] $end
+$var wire 7 $ seg1 [6:0] $end
+$var reg 5 % hours [4:0] $end
+$var reg 6 & minutes [5:0] $end
+$scope module uut $end
+$var wire 5 ' hours [4:0] $end
+$var wire 6 ( minutes [5:0] $end
+$var wire 7 ) seg4 [6:0] $end
+$var wire 7 * seg3 [6:0] $end
+$var wire 7 + seg2 [6:0] $end
+$var wire 7 , seg1 [6:0] $end
+$var wire 4 - digit4 [3:0] $end
+$var wire 4 . digit3 [3:0] $end
+$var wire 4 / digit2 [3:0] $end
+$var wire 4 0 digit1 [3:0] $end
+$scope module decoder1 $end
+$var wire 4 1 digit [3:0] $end
+$var reg 7 2 seg [6:0] $end
+$upscope $end
+$scope module decoder2 $end
+$var wire 4 3 digit [3:0] $end
+$var reg 7 4 seg [6:0] $end
+$upscope $end
+$scope module decoder3 $end
+$var wire 4 5 digit [3:0] $end
+$var reg 7 6 seg [6:0] $end
+$upscope $end
+$scope module decoder4 $end
+$var wire 4 7 digit [3:0] $end
+$var reg 7 8 seg [6:0] $end
+$upscope $end
+$scope module formatter $end
+$var wire 5 9 hours [4:0] $end
+$var wire 6 : minutes [5:0] $end
+$var reg 4 ; digit1 [3:0] $end
+$var reg 4 < digit2 [3:0] $end
+$var reg 4 = digit3 [3:0] $end
+$var reg 4 > digit4 [3:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b101 >
+b11 =
+b1000 <
+b0 ;
+b100011 :
+b1000 9
+b1011011 8
+b101 7
+b1111001 6
+b11 5
+b1111111 4
+b1000 3
+b1111110 2
+b0 1
+b0 0
+b1000 /
+b11 .
+b101 -
+b1111110 ,
+b1111111 +
+b1111001 *
+b1011011 )
+b100011 (
+b1000 '
+b100011 &
+b1000 %
+b1111110 $
+b1111111 #
+b1111001 "
+b1011011 !
+$end
+#10000
+b1111011 !
+b1111011 )
+b1111011 8
+b1111110 "
+b1111110 *
+b1111110 6
+b1101101 #
+b1101101 +
+b1101101 4
+b110000 $
+b110000 ,
+b110000 2
+b1001 -
+b1001 7
+b1001 >
+b0 .
+b0 5
+b0 =
+b10 /
+b10 3
+b10 <
+b1 0
+b1 1
+b1 ;
+b1001 &
+b1001 (
+b1001 :
+b1100 %
+b1100 '
+b1100 9
+#20000
+b1011011 "
+b1011011 *
+b1011011 6
+b1111001 #
+b1111001 +
+b1111001 4
+b1101101 $
+b1101101 ,
+b1101101 2
+b101 .
+b101 5
+b101 =
+b11 /
+b11 3
+b11 <
+b10 0
+b10 1
+b10 ;
+b111011 &
+b111011 (
+b111011 :
+b10111 %
+b10111 '
+b10111 9
+#30000

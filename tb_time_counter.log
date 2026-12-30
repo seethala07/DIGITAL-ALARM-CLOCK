@@ -1,0 +1,11 @@
+VCD info: dumpfile sim/time_counter.vcd opened for output.
+Time = x:x:x
+Time = 0:0:0
+Time = 0:0:1
+Time = 0:0:2
+Time = 0:0:3
+Time = 0:0:4
+Time = 0:0:5
+Time = 8:10:59
+Time = 8:11:0
+tb/tb_time_counter.v:60: $finish called at 140000 (1ps)

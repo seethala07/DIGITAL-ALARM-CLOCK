@@ -1,0 +1,7 @@
+PASS: Seconds counting
+PASS: Seconds to minutes rollover
+PASS: Minutes to hours rollover
+PASS: 23:59:59 reached
+PASS: 24-hour rollover
+Time Counter Verification Completed
+tb/tb_time_counter_rollover.v:89: $finish called at 1728020000 (1ps)

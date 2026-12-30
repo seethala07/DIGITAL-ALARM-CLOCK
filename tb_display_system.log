@@ -1,0 +1,7 @@
+PASS: 08:35
+PASS: 12:09
+PASS: 23:59
+PASS: 00:00
+PASS: 00:00
+Display System Verification Completed
+tb/tb_display_system.v:68: $finish called at 50000 (1ps)

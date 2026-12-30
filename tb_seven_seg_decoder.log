@@ -1,0 +1,16 @@
+VCD info: dumpfile sim/seven_seg_decoder.vcd opened for output.
+Digit | Segments (abcdefg)
+-------------------------
+  0   | 1111110
+  1   | 0110000
+  2   | 1101101
+  3   | 1111001
+  4   | 0110011
+  5   | 1011011
+  6   | 1011111
+  7   | 1110000
+  8   | 1111111
+  9   | 1111011
+-------------------------
+Decoder simulation completed
+tb/tb_seven_seg_decoder.v:37: $finish called at 100000 (1ps)

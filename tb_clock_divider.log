@@ -1,0 +1,16 @@
+VCD info: dumpfile sim/clock_divider.vcd opened for output.
+Time=0 | Count=x | Tick=x
+Time=5000 | Count=0 | Tick=0
+Time=15000 | Count=1 | Tick=0
+Time=25000 | Count=2 | Tick=0
+Time=35000 | Count=3 | Tick=0
+Time=45000 | Count=4 | Tick=0
+Time=55000 | Count=0 | Tick=1
+Time=65000 | Count=1 | Tick=0
+Time=75000 | Count=2 | Tick=0
+Time=85000 | Count=3 | Tick=0
+Time=95000 | Count=4 | Tick=0
+Time=105000 | Count=0 | Tick=1
+Time=115000 | Count=1 | Tick=0
+Time=125000 | Count=2 | Tick=0
+tb/tb_clock_divider.v:31: $finish called at 130000 (1ps)

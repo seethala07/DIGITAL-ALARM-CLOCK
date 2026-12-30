@@ -1,0 +1,5 @@
+VCD info: dumpfile sim/display_driver.vcd opened for output.
+08:35 | 1111110 1111111 : 1111001 1011011
+12:09 | 0110000 1101101 : 1111110 1111011
+23:59 | 1101101 1111001 : 1011011 1111011
+tb/tb_display_driver.v:42: $finish called at 30000 (1ps)

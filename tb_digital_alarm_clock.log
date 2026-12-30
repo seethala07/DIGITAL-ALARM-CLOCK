@@ -1,0 +1,15 @@
+VCD info: dumpfile sim/digital_alarm_clock.vcd opened for output.
+PASS: Current time = 0:0:0
+PASS: Alarm activates at matching time
+PASS: Current time = 0:0:1
+PASS: Alarm deactivates after matching minute
+PASS: Alarm hour increment
+PASS: Alarm minute increment
+Display: 1111110 1111110 : 1111110 0110000
+Alarm Active: 0
+--------------------------------
+TOTAL PASSED: 6
+TOTAL FAILED: 0
+--------------------------------
+TOP LEVEL TEST PASSED
+tb/tb_digital_alarm_clock.v:159: $finish called at 3081000 (1ps)

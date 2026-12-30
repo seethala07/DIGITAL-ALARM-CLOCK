@@ -1,0 +1,63 @@
+$date
+	Wed Dec 30 05:51:07 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_alarm_comparator $end
+$var wire 1 ! alarm_active $end
+$var reg 5 " alarm_hour [4:0] $end
+$var reg 6 # alarm_minute [5:0] $end
+$var reg 5 $ hours [4:0] $end
+$var reg 6 % minutes [5:0] $end
+$scope module uut $end
+$var wire 1 ! alarm_active $end
+$var wire 5 & alarm_hour [4:0] $end
+$var wire 6 ' alarm_minute [5:0] $end
+$var wire 5 ( hours [4:0] $end
+$var wire 6 ) minutes [5:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b11101 )
+b1000 (
+b11110 '
+b1000 &
+b11101 %
+b1000 $
+b11110 #
+b1000 "
+0!
+$end
+#10000
+1!
+b11110 %
+b11110 )
+#20000
+0!
+b1010 $
+b1010 (
+#30000
+b101101 %
+b101101 )
+b1000 $
+b1000 (
+#40000
+1!
+b0 #
+b0 '
+b0 "
+b0 &
+b0 %
+b0 )
+b0 $
+b0 (
+#50000

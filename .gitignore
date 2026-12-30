@@ -1,0 +1,15 @@
+# Simulation executables
+*.vvp
+*.out
+
+# Backup files
+*.save
+*.bak
+*.tmp
+*~
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+VCD info: dumpfile sim/display_formatter.vcd opened for output.
+Time: 08:35
+Time: 12:09
+Time: 23:59
+tb/tb_display_formatter.v:42: $finish called at 30000 (1ps)
