@@ -33,7 +33,4 @@ Worst Slack | 14.246 ns |
 DRC Violations | 0 |
 Estimated Power | 0.25 mW |
 
-## Physical Design
-
-![Final Design](images/final_all.webp.png)
 
